@@ -6,7 +6,17 @@
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 
-Welcome to the **Fictional History Archive**—a repository of massive, culturally shifting events from fictional universes, presented as credible, real-world historical records. Our interface brings an institutional, microfilm-inspired digital-museum aesthetic to the world of fictional lore.
+## What is this?
+
+**Fictional History Archive** is a digital museum for events that happened in imaginary worlds. It presents
+fictional wars, disasters, empires, time travelers, and alternate histories as if they were real museum
+records, complete with dates, timelines, reports, and source-style citations.
+
+You do not need to know how the website is built to browse it. The intended experience is to explore the
+archive, follow a historical timeline, and compare how different fictional universes describe the same
+real-world event.
+
+[Visit the Fictional History Archive](https://allseeingowl.github.io/Fic-His-Arch/).
 
 ## 📖 Project Description
 
